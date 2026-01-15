@@ -16,7 +16,7 @@ export default function TermsPage() {
         {/* Hero Section */}
         <section className="px-[5%] py-16 md:py-24 lg:py-20 relative overflow-hidden bg-gray-50">
           {/* Gradient Circle - top left */}
-          <div className="absolute -top-[4rem] lg:-top-[10rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute -top-16 lg:-top-40 -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""
@@ -134,7 +134,7 @@ export default function TermsPage() {
           </div>
 
           {/* Gradient Circle - bottom right */}
-          <div className="absolute bottom-[10rem] lg:top-[120rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute bottom-40 lg:top-480 -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""

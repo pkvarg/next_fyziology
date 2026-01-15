@@ -43,13 +43,13 @@ export default function PostoperativePhysiotherapyPage() {
       {/* Key Aspects Section with Gradient Circle */}
       <section className="px-[5%] py-8 lg:py-8 relative overflow-hidden">
         {/* Gradient Circle - bottom right */}
-        <div className="absolute -top-[6rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+        <div className="absolute -top-[6rem] lg:-top-40 -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
         <div className="max-w-4xl mx-auto relative z-10">
           {/* Gradient Half Circle - Fyzio for Postoperative */}
-          <div className="lg:flex absolute top-[0rem] -left-[2rem] lg:top-[0.3rem] lg:-left-[4rem] w-40 h-40 pointer-events-none">
+          <div className="lg:flex absolute top-0 -left-[2rem] lg:top-[0.3rem] lg:-left-[4rem] w-40 h-40 pointer-events-none">
             <Image src="/assets/svg/Gradient half circle.svg" alt="" width={80} height={80} className="w-20 lg:w-20 h-20 lg:h-20 object-contain" />
           </div>
           <h2 className="text-[1.5rem] lg:text-2xl font-black mb-4 ml-8 lg:ml-0 leading-6 lg:leading-normal">Fyzioterapia pri poúrazových a pooperačných stavoch</h2>

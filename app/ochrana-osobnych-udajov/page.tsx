@@ -19,7 +19,7 @@ export default function PrivacyPage() {
 
       <div className="privacy-page">
         <section className="px-[5%] py-16 md:py-24 lg:py-20 relative overflow-hidden bg-gray-50">
-          <div className="absolute -top-[2rem] lg:-top-[10rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute -top-[2rem] lg:-top-40 -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image src="/assets/svg/Gradient circle.svg" alt="" width={500} height={500} className="w-full h-full object-contain" />
           </div>
 

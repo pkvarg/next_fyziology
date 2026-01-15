@@ -48,7 +48,7 @@ export default function MobilePhysiotherapyPage() {
           {/* Výhody mobilnej fyzioterapie */}
           <div className="text-left space-y-4 mb-8 lg:px-[10%] relative">
             {/* Gradient Half Circle - left */}
-            <div className="lg:flex absolute top-[0.2rem] -left-[2rem] -lg:top-[40rem] lg:left-[3.25rem] w-40 h-40 pointer-events-none">
+            <div className="lg:flex absolute top-[0.2rem] -left-[2rem] -lg:top-160 lg:left-[3.25rem] w-40 h-40 pointer-events-none">
               <Image src="/assets/svg/Gradient half circle.svg" alt="" width={80} height={80} className="w-20 lg:w-20 h-20 lg:h-20 object-contain" />
             </div>
             <h3 className="text-2xl md:text-xl font-black mb-6 ml-8 lg:ml-0">Výhody mobilnej fyzioterapie</h3>
@@ -131,7 +131,7 @@ export default function MobilePhysiotherapyPage() {
             </div>
           </div>
           {/* Gradient Circle - mobile only right side */}
-          <div className="absolute top-[61rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden 2xl:hidden">
+          <div className="absolute top-[61rem] lg:-top-40 -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden 2xl:hidden">
             <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function MobilePhysiotherapyPage() {
       {/* 6 Service Cards Section */}
       <section className="py-12 md:py-20 lg:py-4 relative overflow-hidden mx-4 lg:mx-0">
         {/* Gradient Circle - right side */}
-        <div className="absolute hidden lg:inline 2xl:hidden top-[0rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute hidden lg:inline 2xl:hidden top-0 lg:-top-40 -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 

@@ -192,7 +192,7 @@ export default function ClientsPage() {
             </div>
           </div>
           {/* Gradient Circle - bottom right */}
-          <div className="absolute top-[30rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute top-[30rem] lg:-top-40 -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""

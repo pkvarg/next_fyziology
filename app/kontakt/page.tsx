@@ -310,7 +310,7 @@ export default function KontaktPage() {
                   allowFullScreen
                   loading="lazy"
                   referrerPolicy="no-referrer-when-downgrade"
-                  className="w-full h-full min-h-[400px]"
+                  className="w-full h-full min-h-100"
                 />
               </div>
             </div>

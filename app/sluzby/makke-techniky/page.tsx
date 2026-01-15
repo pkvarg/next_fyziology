@@ -46,7 +46,7 @@ export default function SoftTechniquesPage() {
           {/* Content */}
           <div className="text-left space-y-4 mb-8 lg:px-[10%] relative">
             {/* Gradient Half Circle - left */}
-            <div className="lg:flex absolute top-[0.2rem] -left-[2rem] -lg:top-[40rem] lg:left-[3rem] w-40 h-40 pointer-events-none">
+            <div className="lg:flex absolute top-[0.2rem] -left-[2rem] -lg:top-160 lg:left-[3rem] w-40 h-40 pointer-events-none">
               <Image src="/assets/svg/Gradient half circle.svg" alt="" width={80} height={80} className="w-20 lg:w-20 h-20 lg:h-20 object-contain" />
             </div>
             <h3 className="text-xl lg:text-2xl font-black mb-6 ml-8 lg:ml-0">Účinky, indikácie a kontraindikácie</h3>

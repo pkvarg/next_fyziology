@@ -4,6 +4,7 @@ import Navigation from "./components/Navigation";
 import CookieConsent from "./components/CookieConsent";
 
 export const metadata: Metadata = {
+  metadataBase: new URL('https://fyziology.sk'),
   title: "Fyziology | Mobilná fyzioterapia Bratislava",
   description: "Fyziology je moderná a dynamická firma, ktorej cieľom je pomáhať klientom dosiahnuť ich maximálny potenciál v oblasti pohybu a zdravia, a to pomocou mobilnej fyzioterapie v Bratislave a okolí.",
   keywords: "fyzioterapia, fyzioterapia bratislava, domáca fyzioterapia, domaca fyzioterapia, mobilná fyzioterapia, mobilna fyzioterapia, masáže bratislava, masaze bratislava, bankovanie bratislava, rehabilitácia, rehabilitacia, ambulantná fyzioterapia, ambulantna fyzioterapia, fyzioterapeut bratislava",

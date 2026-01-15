@@ -14,7 +14,7 @@ export default function MobilePhysiotherapyPage() {
       {/* Hero Section with Title */}
       <section className="px-[5%] py-16 md:py-20 lg:py-16 relative">
         {/* Gradient Circle - top left */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
@@ -131,7 +131,7 @@ export default function MobilePhysiotherapyPage() {
             </div>
           </div>
           {/* Gradient Circle - mobile only right side */}
-          <div className="absolute top-[61rem] lg:-top-[10rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden 2xl:hidden">
+          <div className="absolute top-[61rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden 2xl:hidden">
             <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
           </div>
         </div>
@@ -140,7 +140,7 @@ export default function MobilePhysiotherapyPage() {
       {/* 6 Service Cards Section */}
       <section className="py-12 md:py-20 lg:py-4 relative overflow-hidden mx-4 lg:mx-0">
         {/* Gradient Circle - right side */}
-        <div className="absolute hidden lg:inline 2xl:hidden top-[0rem] lg:-top-[10rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute hidden lg:inline 2xl:hidden top-[0rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 

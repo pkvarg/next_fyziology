@@ -16,7 +16,7 @@ export default function ComplaintsPage() {
         {/* Hero Section */}
         <section className="px-[5%] py-16 md:py-24 lg:py-20 relative overflow-hidden bg-gray-50">
           {/* Gradient Circle - top left */}
-          <div className="absolute top-[0rem] lg:-top-[10rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute top-[0rem] lg:-top-[10rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""
@@ -64,7 +64,7 @@ export default function ComplaintsPage() {
           </div>
 
           {/* Gradient Circle - bottom right */}
-          <div className="absolute bottom-[10rem] lg:top-[40rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute bottom-[10rem] lg:top-[40rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""

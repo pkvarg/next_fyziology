@@ -14,7 +14,7 @@ export default function BankingPage() {
       {/* Hero Section with Title */}
       <section className="px-[5%] pt-16 pb-8 md:py-20 lg:pt-16 lg:pb-8 relative">
         {/* Gradient Circle - top left */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-32 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-32 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
@@ -108,7 +108,7 @@ export default function BankingPage() {
       {/* Fotogaléria Section */}
       <section className="px-[5%] py-12 md:py-20 lg:py-16 relative overflow-x-hidden">
         {/* Gradient Circle - desktop only bottom right near Gallery */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[6rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[6rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
         <div className="max-w-5xl mx-auto">

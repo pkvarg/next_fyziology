@@ -13,7 +13,7 @@ export default function ServicesPage() {
     <div className="services relative overflow-hidden">
       <div className="px-[5%] py-16 md:py-24 lg:py-28 text-center relative">
         {/* Gradient Circle - top left */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
@@ -57,7 +57,7 @@ export default function ServicesPage() {
 
       <section className="px-[5%] -mt-0 lg:mt-0 pt-0 pb-16 md:py-24 lg:py-16 relative">
         {/* Gradient Circle - bottom right near CTA */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[14rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[14rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 

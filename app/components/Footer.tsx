@@ -39,7 +39,7 @@ export default function Footer() {
 
             {/* Email */}
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+              <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                 <Image src="/assets/svg/Email icon.svg" alt="Email" width={32} height={32} />
               </div>
               <div>
@@ -55,7 +55,7 @@ export default function Footer() {
 
             {/* Phone */}
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+              <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                 <Image src="/assets/svg/Phone icon.svg" alt="Phone" width={32} height={32} />
               </div>
               <div>
@@ -71,7 +71,7 @@ export default function Footer() {
 
             {/* Address */}
             <div className="flex items-start gap-4 mb-6">
-              <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+              <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                 <Image src="/assets/svg/Pin icon.svg" alt="Location" width={32} height={32} />
               </div>
               <div>
@@ -91,7 +91,7 @@ export default function Footer() {
 
             {/* Company Info */}
             <div className="flex items-start gap-4 mb-8">
-              <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+              <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                 <Image src="/assets/svg/Card icon.svg" alt="ID Card" width={32} height={32} />
               </div>
               <div>

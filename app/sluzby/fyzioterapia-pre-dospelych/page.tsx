@@ -14,7 +14,7 @@ export default function AdultPhysiotherapyPage() {
       {/* Hero Section with Gradient Circle */}
       <section className="px-[5%] py-4 lg:py-4 relative overflow-hidden">
         {/* Gradient Circle - top left */}
-        <div className="absolute -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+        <div className="absolute -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
@@ -40,7 +40,7 @@ export default function AdultPhysiotherapyPage() {
       {/* Key Aspects Section with Gradient Circle */}
       <section className="px-[5%] py-8 lg:py-8 relative overflow-hidden">
         {/* Gradient Circle - bottom right */}
-        <div className="absolute -top-[6rem] lg:-top-[10rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+        <div className="absolute -top-[6rem] lg:-top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 

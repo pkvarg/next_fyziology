@@ -14,7 +14,7 @@ export default function MassagesPage() {
       {/* Hero Section with Title */}
       <section className="px-[5%] !pb-8 md:py-20 !pt-16 relative">
         {/* Gradient Circle - top left */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden -top-[6rem] lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
 
@@ -98,7 +98,7 @@ export default function MassagesPage() {
           </Link>
         </div>
         {/* Gradient Circle - bottom right */}
-        <div className="absolute top-[52rem] lg:top-[10rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+        <div className="absolute top-[52rem] lg:top-[10rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
           <Image src="/assets/svg/Gradient circle.svg" alt="" width={1000} height={1000} className="w-full h-full object-contain" />
         </div>
       </section>

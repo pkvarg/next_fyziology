@@ -233,7 +233,7 @@ export default function KontaktPage() {
                 <h2 className="text-3xl font-bold mb-8">Kontaktujte nás</h2>
 
                 <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+                  <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                     <Image src="/assets/svg/Email icon.svg" alt="Email" width={32} height={32} />
                   </div>
                   <div>
@@ -248,7 +248,7 @@ export default function KontaktPage() {
                 </div>
 
                 <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+                  <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                     <Image src="/assets/svg/Phone icon.svg" alt="Phone" width={32} height={32} />
                   </div>
                   <div>
@@ -263,7 +263,7 @@ export default function KontaktPage() {
                 </div>
 
                 <div className="flex items-start gap-4 mb-6">
-                  <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+                  <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                     <Image src="/assets/svg/Pin icon.svg" alt="Location" width={32} height={32} />
                   </div>
                   <div>
@@ -282,7 +282,7 @@ export default function KontaktPage() {
                 </div>
 
                 <div className="flex items-start gap-4 mb-8">
-                  <div className="w-12 h-12 flex-shrink-0 flex items-center justify-center">
+                  <div className="w-12 h-12 shrink-0 flex items-center justify-center">
                     <Image src="/assets/svg/Card icon.svg" alt="ID Card" width={32} height={32} />
                   </div>
                   <div>

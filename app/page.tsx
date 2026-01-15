@@ -76,7 +76,7 @@ export default function HomePage() {
       <div className="index">
         {/* Hero Section */}
         <section className="px-[5%] py-16 md:py-24 lg:py-16 relative overflow-hidden bg-gray-50">
-          <div className="absolute -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image src="/assets/svg/Gradient circle.svg" alt="" width={500} height={500} className="w-full h-full object-contain" />
           </div>
 
@@ -125,7 +125,7 @@ export default function HomePage() {
 
         {/* Typy fyzioterapie Section */}
         <section className="px-[5%] py-12 md:py-20 lg:py-24 bg-gray-50 relative overflow-hidden">
-          <div className="absolute -top-[7rem] lg:-top-[11rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
+          <div className="absolute -top-[7rem] lg:-top-[11rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60 md:hidden lg:inline 2xl:hidden">
             <Image src="/assets/svg/Gradient circle.svg" alt="" width={500} height={500} className="w-full h-full object-contain" />
           </div>
 
@@ -179,7 +179,7 @@ export default function HomePage() {
               </div>
 
               <div className="flex flex-col lg:flex-row gap-8 items-center bg-gray-50 rounded-3xl lg:p-8 mt-12 lg:mx-[5%]">
-                <div className="flex-shrink-0 relative">
+                <div className="shrink-0 relative">
                   <Image src="/assets/images/vlado.jpg" alt="Mgr. Vladimír Chovanec - profesionálny fyzioterapeut v Bratislave" width={256} height={256} className="w-48 h-48 lg:w-64 lg:h-64 rounded-full object-cover shadow-lg" />
                   <div className="absolute inset-0 rounded-full bg-gradient-to-r from-transparent via-blue-500/20 to-cyan-400/30" />
                 </div>

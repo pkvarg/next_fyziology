@@ -16,7 +16,7 @@ export default function PricingPage() {
       <div className="pricing relative overflow-hidden">
         <div className="px-[5%] py-16 md:py-24 lg:py-8 text-center relative">
           {/* Gradient Circle - top left */}
-          <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+          <div className="absolute md:hidden lg:inline 2xl:hidden -top-24 lg:-top-[12rem] -left-48 lg:-left-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
             <Image
               src="/assets/svg/Gradient circle.svg"
               alt=""
@@ -42,13 +42,13 @@ export default function PricingPage() {
                   <h3 className="text-xl font-bold mb-6 text-center">Mobilná fyzioterapia</h3>
                   <ul className="space-y-4">
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">25 min./ <span className="font-bold">35 €</span></span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">50 min./ <span className="font-bold">60 €</span></span>
@@ -59,18 +59,18 @@ export default function PricingPage() {
                         alt=""
                         width={20}
                         height={20}
-                        className="w-5 h-5 mt-1 mr-3 flex-shrink-0"
+                        className="w-5 h-5 mt-1 mr-3 shrink-0"
                       />
                       <span className="font-bold text-primary-color">Balík mobilnej fyzioterapie</span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">10x 25 min./ <span className="font-bold">315 € (9+1)</span></span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">10x 50 min./ <span className="font-bold">480 € (8+2)</span></span>
@@ -83,13 +83,13 @@ export default function PricingPage() {
                   <h3 className="text-xl font-bold mb-6 text-center">Ambulantná fyzioterapia</h3>
                   <ul className="space-y-4">
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">25 min./ <span className="font-bold">25 €</span></span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">50 min./ <span className="font-bold">45 €</span></span>
@@ -100,18 +100,18 @@ export default function PricingPage() {
                         alt=""
                         width={20}
                         height={20}
-                        className="w-5 h-5 mt-1 mr-3 flex-shrink-0"
+                        className="w-5 h-5 mt-1 mr-3 shrink-0"
                       />
                       <span className="font-bold text-primary-color">Balík ambulantnej fyzioterapie</span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">10x 25 min./ <span className="font-bold">225 € (9+1)</span></span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">10x 50 min./ <span className="font-bold">405 € (9+1)</span></span>
@@ -124,7 +124,7 @@ export default function PricingPage() {
                   <h3 className="text-xl font-bold mb-6 text-center">Bankovanie</h3>
                   <ul className="space-y-4">
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">25 min./ <span className="font-bold">25 €</span></span>
@@ -137,13 +137,13 @@ export default function PricingPage() {
                   <h3 className="text-xl font-bold mb-6 text-center">Masáže</h3>
                   <ul className="space-y-4">
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">25 min./ <span className="font-bold">30 €</span></span>
                     </li>
                     <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">
+                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
                         <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                       </svg>
                       <span className="text-gray-700">50 min./ <span className="font-bold">45 €</span></span>
@@ -156,7 +156,7 @@ export default function PricingPage() {
         </div>
 
         {/* Gradient Circle - bottom right near CTA */}
-        <div className="absolute md:hidden lg:inline 2xl:hidden top-[84rem] lg:top-[42rem] -right-48 lg:-right-96 w-[100%] lg:w-[50%] h-auto pointer-events-none opacity-60">
+        <div className="absolute md:hidden lg:inline 2xl:hidden top-[84rem] lg:top-[42rem] -right-48 lg:-right-96 w-full lg:w-[50%] h-auto pointer-events-none opacity-60">
           <Image
             src="/assets/svg/Gradient circle.svg"
             alt=""

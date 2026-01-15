@@ -1,26 +1,174 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --primary-color: #0c5eb6;
+  --background: #fafafa;
+  --foreground: #333333;
 }
 
 @theme inline {
+  --color-primary: #0c5eb6;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'Wix Madefor Text', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.primary-color {
+  color: var(--primary-color);
+}
+
+.bg-primary-color {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+@font-face {
+  font-family: 'Wix Madefor Text';
+  src: url('/fonts/wix-madefor/WixMadeforText-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Wix Madefor Text';
+  src: url('/fonts/wix-madefor/WixMadeforText-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Coustard';
+  src: url('https://fonts.googleapis.com/css2?family=Coustard:wght@400;900&display=swap');
+}
+
+@font-face {
+  font-family: 'Charmonman';
+  src: url('https://fonts.googleapis.com/css2?family=Charmonman:wght@400;700&display=swap');
+}
+
+.cookie-consent {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.98);
+  border-top: 2px solid var(--primary-color);
+  box-shadow: 0 -4px 20px rgba(0, 0, 0, 0.1);
+  padding: 1.5rem;
+  z-index: 9999;
+  backdrop-filter: blur(10px);
+  animation: slideUp 0.5s ease-out;
+}
+
+.cookie-consent.hidden {
+  display: none;
+}
+
+.cookie-consent-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  align-items: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .cookie-consent-content {
+    flex-direction: row;
+    text-align: left;
+    justify-content: space-between;
+  }
+}
+
+.cookie-consent-text {
+  flex: 1;
+  color: #333333;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (min-width: 768px) {
+  .cookie-consent-text {
+    padding-right: 2rem;
+  }
+}
+
+.cookie-consent-link {
+  color: var(--primary-color);
+  text-decoration: underline;
+  font-weight: 500;
+  margin-left: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.cookie-consent-link:hover {
+  color: #0a4c8c;
+}
+
+.cookie-consent-buttons {
+  display: flex;
+  gap: 0.75rem;
+  flex-shrink: 0;
+}
+
+.cookie-consent-accept,
+.cookie-consent-decline {
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  font-weight: 500;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid var(--primary-color);
+  white-space: nowrap;
+}
+
+.cookie-consent-accept {
+  background-color: var(--primary-color);
+  color: #ffffff;
+}
+
+.cookie-consent-accept:hover {
+  background-color: #0a4c8c;
+  border-color: #0a4c8c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(12, 94, 182, 0.3);
+}
+
+.cookie-consent-decline {
+  background-color: transparent;
+  color: var(--primary-color);
+}
+
+.cookie-consent-decline:hover {
+  background-color: rgba(12, 94, 182, 0.1);
+  transform: translateY(-2px);
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
 }

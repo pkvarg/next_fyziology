@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
-import SchemaMarkup from '@/components/SchemaMarkup';
-import Footer from '@/components/Footer';
+import SchemaMarkup from '../components/SchemaMarkup';
+import Footer from '../components/Footer';
 
 export const metadata: Metadata = {
   title: 'Všeobecné obchodné podmienky',

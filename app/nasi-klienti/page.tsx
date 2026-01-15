@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Image from 'next/image';
 import Link from 'next/link';
-import SchemaMarkup from '@/components/SchemaMarkup';
-import Footer from '@/components/Footer';
+import SchemaMarkup from '../components/SchemaMarkup';
+import Footer from '../components/Footer';
 
 export const metadata: Metadata = {
   title: 'Naši klienti',

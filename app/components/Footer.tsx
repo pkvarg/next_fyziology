@@ -129,7 +129,7 @@ export default function Footer() {
         {/* Footer Links */}
         <div className="mt-16 pt-8 border-t border-white/20">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-[#c5eaf4]">
-            <p>©2025 Fyziology</p>
+            <p>©{new Date().getFullYear()} Fyziology</p>
             <div className="flex flex-wrap justify-center gap-6">
               <Link href="/vseobecne-obchodne-podmienky" className="hover:text-cyan-300 transition-colors">
                 Všeobecné obchodné podmienky
@@ -144,6 +144,16 @@ export default function Footer() {
                 Cookies
               </Link>
             </div>
+          </div>
+          <div className="mt-4 text-center text-xs text-[#c5eaf4]/80">
+            <a
+              href="https://pictusweb.sk"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="hover:text-cyan-300 transition-colors"
+            >
+              <span className="font-mono">&lt;/&gt;</span> PICTUSWEB
+            </a>
           </div>
         </div>
       </div>

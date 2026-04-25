@@ -9,40 +9,20 @@ export default function Navigation() {
   const [servicesMenuOpen, setServicesMenuOpen] = useState(false);
 
   return (
-    <nav className="bg-[#fafafa] shadow-sm sticky top-0 z-50">
+    <nav className="navbar-1 sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-[5%]">
         <div className="flex justify-between items-center h-20">
           {/* Logo */}
-          <Link href="/" className="flex justify-center items-center text-2xl uppercase gap-2">
+          <Link href="/" className="logo flex justify-center items-center text-2xl uppercase">
             <Image
               src="/assets/images/logo.png"
               alt="Fyziology - mobilná fyzioterapia Bratislava"
-              width={60}
-              height={60}
-              className="mr-2"
+              width={68}
+              height={64}
+              className="mr-4 h-16 w-auto"
+              priority
             />
-            <div className="flex flex-col leading-none">
-              <span
-                className="primary-color text-lg tracking-[5px]"
-                style={{ fontFamily: "'Coustard', serif", transform: 'translateY(-10px)' }}
-              >
-                FYZIO
-              </span>
-              <span
-                className="text-2xl font-normal"
-                style={{
-                  fontFamily: "'Charmonman', serif",
-                  background: 'linear-gradient(to bottom, #67bfae 50%, #0c5eb6)',
-                  WebkitBackgroundClip: 'text',
-                  WebkitTextFillColor: 'transparent',
-                  textTransform: 'lowercase',
-                  transform: 'translate(-34px, 12px)',
-                  lineHeight: '2'
-                }}
-              >
-                logy
-              </span>
-            </div>
+            <span id="first" className="primary-color">FYZIO</span><span id="second">logy</span>
           </Link>
 
           {/* Desktop Menu */}
@@ -67,11 +47,8 @@ export default function Navigation() {
                   <Link href="/sluzby/mobilna-fyzioterapia" className="block px-5 py-3 text-[#333333] hover:bg-gray-50 hover:text-[#0c5eb6] transition-colors border-b border-gray-200">
                     Mobilná a ambulantná fyzioterapia
                   </Link>
-                  <Link href="/sluzby/bankovanie" className="block px-5 py-3 text-[#333333] hover:bg-gray-50 hover:text-[#0c5eb6] transition-colors border-b border-gray-200">
+                  <Link href="/sluzby/bankovanie" className="block px-5 py-3 text-[#333333] hover:bg-gray-50 hover:text-[#0c5eb6] transition-colors">
                     Bankovanie
-                  </Link>
-                  <Link href="/sluzby/masaze" className="block px-5 py-3 text-[#333333] hover:bg-gray-50 hover:text-[#0c5eb6] transition-colors">
-                    Masáže
                   </Link>
                 </div>
               )}
@@ -136,13 +113,6 @@ export default function Navigation() {
                     onClick={() => setMobileMenuOpen(false)}
                   >
                     Bankovanie
-                  </Link>
-                  <Link
-                    href="/sluzby/masaze"
-                    className="text-[#333333] hover:text-[#0c5eb6] py-2 px-4 text-sm transition-colors"
-                    onClick={() => setMobileMenuOpen(false)}
-                  >
-                    Masáže
                   </Link>
                 </div>
               </div>

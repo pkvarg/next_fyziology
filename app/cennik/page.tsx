@@ -6,7 +6,7 @@ import Footer from '../components/Footer';
 
 export const metadata: Metadata = {
   title: 'Cenník',
-  description: 'Cenník fyzioterapeutických služieb Fyziology v Bratislave. Transparentné ceny za mobilnú fyzioterapiu, ambulantnú fyzioterapiu, bankovanie a masáže. Vstupná konzultácia zdarma.',
+  description: 'Cenník fyzioterapeutických služieb Fyziology v Bratislave. Transparentné ceny za mobilnú fyzioterapiu, ambulantnú fyzioterapiu a bankovanie. Vstupná konzultácia zdarma.',
 };
 
 export default function PricingPage() {
@@ -26,7 +26,7 @@ export default function PricingPage() {
             />
           </div>
 
-          <h1 className="text-4xl md:text-6xl font-black mb-5 md:mb-6 relative z-10">Cenník</h1>
+          <h1 className="text-5xl md:text-6xl font-black mb-5 md:mb-6 relative z-10">Cenník</h1>
           <div className="max-w-3xl mx-auto md:text-lg relative z-10 mt-12">
             <p>Dohodnite si stretnutie s naším fyzioterapeutom a vstupnú konzultáciu máte zdarma.<br />Ak nemáte čas na stretnutie, konzultovať vieme aj telefonicky.</p>
             <p className="mt-4">Využite náš výhodný balík mobilnej fyzioterapie priamo u Vás doma alebo balík<br />ambulantnej fyzioterapie v priestoroch našej prevádzky.</p>
@@ -36,119 +36,58 @@ export default function PricingPage() {
         <div className="relative overflow-hidden">
           <div className="px-[5%] py-12 lg:py-16 relative z-10">
             <div className="container mx-auto max-w-7xl">
-              <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8">
+              <div className="grid md:grid-cols-2 gap-6 lg:gap-8 max-w-4xl mx-auto">
                 {/* Mobilná fyzioterapia */}
-                <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg">
-                  <h3 className="text-xl font-bold mb-6 text-center">Mobilná fyzioterapia</h3>
-                  <ul className="space-y-4">
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">25 min./ <span className="font-bold">35 €</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">50 min./ <span className="font-bold">60 €</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <Image
-                        src="/assets/svg/Discount.svg"
-                        alt=""
-                        width={20}
-                        height={20}
-                        className="w-5 h-5 mt-1 mr-3 shrink-0"
-                      />
-                      <span className="font-bold text-primary-color">Balík mobilnej fyzioterapie</span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">10x 25 min./ <span className="font-bold">315 € (9+1)</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">10x 50 min./ <span className="font-bold">480 € (8+2)</span></span>
-                    </li>
-                  </ul>
+                <div className="bg-white rounded-3xl px-8 py-8 md:px-10 md:py-10 shadow-sm relative overflow-hidden transition-all duration-300 hover:shadow-md hover:-translate-y-2">
+                  <div className="absolute -top-[25rem] -right-[25rem] w-[50rem] h-[50rem] pointer-events-none opacity-50 hidden lg:block 2xl:hidden">
+                    <Image src="/assets/svg/Gradient circle.svg" alt="" width={800} height={800} className="w-full h-full object-contain" />
+                  </div>
+                  <div className="relative z-10">
+                    <h3 className="text-xl md:text-2xl font-black mb-6 text-[#2563a7] text-left">Mobilná fyzioterapia</h3>
+                    <div className="grid grid-cols-1 gap-2.5 text-left">
+                      <p className="text-gray-700 text-base">25 min./ <span className="font-bold">35 €</span></p>
+                      <p className="text-gray-700 text-base">50 min./ <span className="font-bold">60 €</span></p>
+                      <div className="flex items-center">
+                        <Image src="/assets/svg/Discount.svg" alt="" width={32} height={32} className="w-8 h-8 mr-3 shrink-0" />
+                        <p className="font-bold text-primary-color text-base">Balík mobilnej fyzioterapie</p>
+                      </div>
+                      <p className="text-gray-700 text-base">10x 25 min./ <span className="font-bold">315 € (9+1)</span></p>
+                      <p className="text-gray-700 text-base">10x 50 min./ <span className="font-bold">480 € (8+2)</span></p>
+                    </div>
+                  </div>
                 </div>
 
                 {/* Ambulantná fyzioterapia */}
-                <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg">
-                  <h3 className="text-xl font-bold mb-6 text-center">Ambulantná fyzioterapia</h3>
-                  <ul className="space-y-4">
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">25 min./ <span className="font-bold">25 €</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">50 min./ <span className="font-bold">45 €</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <Image
-                        src="/assets/svg/Discount.svg"
-                        alt=""
-                        width={20}
-                        height={20}
-                        className="w-5 h-5 mt-1 mr-3 shrink-0"
-                      />
-                      <span className="font-bold text-primary-color">Balík ambulantnej fyzioterapie</span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">10x 25 min./ <span className="font-bold">225 € (9+1)</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">10x 50 min./ <span className="font-bold">405 € (9+1)</span></span>
-                    </li>
-                  </ul>
+                <div className="bg-white rounded-3xl px-8 py-8 md:px-10 md:py-10 shadow-sm relative overflow-hidden transition-all duration-300 hover:shadow-md hover:-translate-y-2">
+                  <div className="absolute -top-[25rem] -right-[25rem] w-[50rem] h-[50rem] pointer-events-none opacity-50 hidden lg:block 2xl:hidden">
+                    <Image src="/assets/svg/Gradient circle.svg" alt="" width={800} height={800} className="w-full h-full object-contain" />
+                  </div>
+                  <div className="relative z-10">
+                    <h3 className="text-xl md:text-2xl font-black mb-6 text-[#2563a7] text-left">Ambulantná fyzioterapia</h3>
+                    <div className="grid grid-cols-1 gap-2.5 text-left">
+                      <p className="text-gray-700 text-base">25 min./ <span className="font-bold">25 €</span></p>
+                      <p className="text-gray-700 text-base">50 min./ <span className="font-bold">45 €</span></p>
+                      <div className="flex items-center">
+                        <Image src="/assets/svg/Discount.svg" alt="" width={32} height={32} className="w-8 h-8 mr-3 shrink-0" />
+                        <p className="font-bold text-primary-color text-base">Balík ambulantnej fyzioterapie</p>
+                      </div>
+                      <p className="text-gray-700 text-base">10x 25 min./ <span className="font-bold">225 € (9+1)</span></p>
+                      <p className="text-gray-700 text-base">10x 50 min./ <span className="font-bold">405 € (9+1)</span></p>
+                    </div>
+                  </div>
                 </div>
 
                 {/* Bankovanie */}
-                <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg">
-                  <h3 className="text-xl font-bold mb-6 text-center">Bankovanie</h3>
-                  <ul className="space-y-4">
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">25 min./ <span className="font-bold">25 €</span></span>
-                    </li>
-                  </ul>
-                </div>
-
-                {/* Masáže */}
-                <div className="bg-white rounded-2xl p-6 lg:p-8 shadow-lg">
-                  <h3 className="text-xl font-bold mb-6 text-center">Masáže</h3>
-                  <ul className="space-y-4">
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">25 min./ <span className="font-bold">30 €</span></span>
-                    </li>
-                    <li className="flex items-start">
-                      <svg className="w-5 h-5 text-primary-color mt-1 mr-3 shrink-0" fill="currentColor" viewBox="0 0 20 20">
-                        <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
-                      </svg>
-                      <span className="text-gray-700">50 min./ <span className="font-bold">45 €</span></span>
-                    </li>
-                  </ul>
+                <div className="bg-white rounded-3xl px-8 py-8 md:px-10 md:py-10 shadow-sm relative overflow-hidden transition-all duration-300 hover:shadow-md hover:-translate-y-2">
+                  <div className="absolute -top-[25rem] -right-[25rem] w-[50rem] h-[50rem] pointer-events-none opacity-50 hidden lg:block 2xl:hidden">
+                    <Image src="/assets/svg/Gradient circle.svg" alt="" width={800} height={800} className="w-full h-full object-contain" />
+                  </div>
+                  <div className="relative z-10">
+                    <h3 className="text-xl md:text-2xl font-black mb-6 text-[#2563a7] text-left">Bankovanie</h3>
+                    <div className="grid grid-cols-1 gap-2.5 text-left">
+                      <p className="text-gray-700 text-base">25 min./ <span className="font-bold">25 €</span></p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </div>

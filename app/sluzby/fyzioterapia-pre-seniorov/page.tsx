@@ -34,7 +34,7 @@ export default function SeniorPhysiotherapyPage() {
               Áno, venujeme sa aj starším vekovým skupinám, ktoré aj v pokročilejšom veku vďaka pohybu chcú udržiavať svoje telo aktívne a v dobrej fyzickej kondícii.
             </p>
             <p>
-              Vek nehrá žiadnu rola a keďže chápeme, že nie každý môže využívať ambulantnú fyzioterapiu, tak pre imobilnejších pacientov ponúkame možnosť fyzioterapie priamo u Vás doma!
+              Vek nehrá žiadnu rolu a keďže chápeme, že nie každý môže využívať ambulantnú fyzioterapiu, tak pre imobilnejších pacientov ponúkame možnosť fyzioterapie priamo u Vás doma!
             </p>
             <p>
               Fyzioterapia pre dôchodcov je veľmi dôležitá, pretože pomáha udržiavať a zlepšovať fyzickú kondíciu, zmierňuje bolesti a zvyšuje kvalitu života. Tu je niekoľko kľúčových aspektov:
